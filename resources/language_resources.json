@@ -1,0 +1,273 @@
+{
+  "Python": {
+    "description": "🐍 Python – це високорівнева, інтерпретована мова програмування загального призначення, яка відома своєю простотою, зрозумілим синтаксисом та широкою сферою застосування. Завдяки мінімалістичному коду та великій стандартній бібліотеці Python підходить як для новачків, так і для професіоналів.\n\nОсновні особливості:\n- Простий і читабельний синтаксис (майже як англійська мова)\n- Динамічна типізація та автоматичне керування пам’яттю\n- Велика кількість бібліотек для різних задач (NumPy, Pandas, TensorFlow, Django)\n- Кросплатформеність: працює на Windows, macOS, Linux\n- Використовується у веб-розробці, аналізі даних, машинному навчанні, кібербезпеці, автоматизації\n\nПриклад коду:\n```python\nprint(\"Hello, world!\")\n```\nПопулярні сфери використання:\n✅ Веб-розробка (Django, Flask)\n✅ Data Science та машинне навчання (Pandas, TensorFlow, Scikit-learn)\n✅ Автоматизація та скрипти (Selenium, BeautifulSoup)\n✅ Розробка ігор (Pygame)\n✅ Кібербезпека (Scapy, pwntools)",
+    "videos": [
+      "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "https://www.youtube.com/watch?v=_uQrJ0TkZlc",
+      "https://www.youtube.com/watch?v=nLRL_NcnK-4",
+      "https://www.youtube.com/watch?v=ix9cRaBkVe0",
+      "https://www.youtube.com/playlist?list=PLv_f6irHIrAgATViHBH5JRwrpIiei7t_6",
+      "https://itvdn.com/ua/video/python-start-ua",
+      "https://itvdn.com/ua/video/python-essential-ua-v2"
+    ],
+    "books": [
+      "Automate the Boring Stuff with Python - https://automatetheboringstuff.com/",
+      "Python Crash Course - https://nostarch.com/pythoncrashcourse2e",
+      "Head First Python - https://www.oreilly.com/library/view/head-first-python/9781491919521/",
+      "Програмуємо на Python - https://uaspectr.com/2020/08/04/knygy-dlya-vyvchennya-python/",
+      "Python для дітей. Веселий вступ до програмування - https://book-ye.com.ua/catalog/programuvannya/python-dlya-ditej-veselyj-vstup-do-programuvannya/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/python"
+    ]
+  },
+  "Java": {
+    "description": "☕ Java – це потужна об'єктно-орієнтована мова програмування, що працює за принципом 'Write Once, Run Anywhere' (Напиши раз – запускай всюди). Завдяки своїй стабільності та безпеці Java широко використовується у великих корпоративних додатках, Android-розробці та серверних системах.\n\nОсновні особливості:\n- Строга типізація та об'єктно-орієнтований підхід\n- Підтримка багатопотоковості (Threading)\n- Висока продуктивність завдяки JVM (Java Virtual Machine)\n- Кросплатформеність: можна запускати на будь-якій ОС, де є JVM\n- Використовується у великих масштабованих системах\n\nПриклад коду:\n```java\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, world!\");\n    }\n}\n```\nПопулярні сфери використання:**\n✅ Android-розробка (Android SDK)\n✅ Розробка корпоративних додатків (Spring, Hibernate)\n✅ Фінансові та банківські системи\n✅ Великі серверні рішення (Spring Boot, Microservices)\n✅ Ігрова індустрія (LibGDX, JMonkeyEngine)",
+    "videos": [
+      "https://www.youtube.com/watch?v=8cm1x4bC610",
+      "https://www.youtube.com/watch?v=GoXwIVyNvX0",
+      "https://www.youtube.com/watch?v=xk4_1vDrzzo",
+      "https://www.youtube.com/watch?v=grEKMHGYyns",
+      "https://itvdn.com/ua/video/java-essential-ua"
+    ],
+    "books": [
+      "Head First Java - https://www.oreilly.com/library/view/head-first-java/9780596009205/",
+      "Effective Java - https://www.pearson.com/en-us/subject-catalog/p/effective-java-3rd-edition/P200000003910",
+      "Java: The Complete Reference - https://www.oreilly.com/library/view/java-the-complete/9781260440249/",
+      "Програмування мовами Python та Java (комплект із 2 книг) - https://www.yakaboo.ua/ua/programuvannja-movami-python-ta-java-komplekt-iz-2-knig.html"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/java"
+    ]
+  },
+  "C++": {
+    "description": "💻 C++ – це потужна мова програмування, яка поєднує в собі можливості процедурного, об'єктно-орієнтованого та узагальненого програмування. Вона широко використовується для розробки системного та прикладного програмного забезпечення, ігор, драйверів, клієнт-серверних додатків та багато іншого.\n\nОсновні особливості:\n- Висока продуктивність та ефективне використання ресурсів\n- Підтримка низькорівневого маніпулювання пам'яттю\n- Багатий набір бібліотек та фреймворків\n- Кросплатформеність: можливість компіляції на різних операційних системах\n- Підтримка об'єктно-орієнтованого та узагальненого програмування\n\nПриклад коду:\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"Hello, world!\" << std::endl;\n    return 0;\n}\n```\nПопулярні сфери використання:\n✅ Розробка ігор (Unreal Engine, CryEngine)\n✅ Системне програмування (операційні системи, драйвери)\n✅ Вбудовані системи\n✅ Фінансові додатки з високою продуктивністю\n✅ Розробка графічних додатків та інтерфейсів",
+    "videos": [
+      "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
+      "https://www.youtube.com/watch?v=Rub-JsjMhWY",
+      "https://www.youtube.com/watch?v=-TkoO8Z07hI",
+      "https://www.youtube.com/watch?v=8jLOx1hD3_o",
+      "https://www.youtube.com/playlist?list=PLQOaTSbfxUtCrKs0nicOg2npJQYSPGO9r",
+      "https://www.youtube.com/playlist?list=PL0lO_mIqDDFUQGkMZGAf2z1Hj8FvF5CVk"
+    ],
+    "books": [
+      "The C++ Programming Language by Bjarne Stroustrup - https://www.stroustrup.com/",
+      "Effective Modern C++ - https://www.oreilly.com/library/view/effective-modern-c/9781491908419/",
+      "C++ Primer (5th Edition) - https://www.pearson.com/us/higher-education/program/Lippman-C-Plus-Plus-Primer-5th-Edition/PGM79133.html",
+      "Programming: Principles and Practice Using C++ - https://www.stroustrup.com/programming.html",
+      "C++ для початківців - https://w3schoolsua.github.io/cpp/index.html"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/cpp"
+    ]
+  },
+  "PHP": {
+    "description": "🌐 PHP – це популярна серверна мова програмування, спеціально розроблена для створення динамічних веб-сторінок та веб-додатків. Вона легко інтегрується з HTML та базами даних, що робить її ідеальним вибором для веб-розробників.\n\nОсновні особливості:\n- Простий та зрозумілий синтаксис\n- Широка підтримка баз даних (MySQL, PostgreSQL, SQLite)\n- Велика спільнота та безліч готових рішень\n- Підтримка об'єктно-орієнтованого програмування\n- Кросплатформеність: працює на більшості веб-серверів та операційних систем\n\nПриклад коду:\n```php\n<?php\necho \"Hello, world!\";\n?>\n```\nПопулярні сфери використання:\n✅ Розробка веб-сайтів та веб-додатків\n✅ Створення систем керування контентом (WordPress, Joomla)\n✅ Розробка інтернет-магазинів (OpenCart, Magento)\n✅ Створення RESTful API\n✅ Генерація динамічного контенту на сервері",
+    "videos": [
+      "https://www.youtube.com/watch?v=m52ljs78S24&list=PL0eyrZgxdwhwwQQZA79OzYwl5ewA7HQih",
+      "https://www.youtube.com/watch?v=sVbEyFZKgqk&list=PLr3d3QYzkw2xabQRUpcZ_IBk9W50M9pe-",
+      "https://www.youtube.com/watch?v=q-pn_B5pFi0",
+      "https://www.youtube.com/watch?v=fw5ObX8P6as",
+      "https://www.youtube.com/playlist?list=PLDqGb8hF1l8AQpUh7r8ePHqRj6nN6rYlI",
+      "https://www.youtube.com/playlist?list=PLF0A6F8CDFCFDA7E2"
+    ],
+    "books": [
+      "Learning PHP - https://ukrarmor.com/wp-content/uploads/2017/02/Learning_PHP_A_Gentle_Introduction_to_the_Web_39_s_Most_Popular_Language.pdf",
+      "PHP and MySQL: From Novice to Professional by Kevin Yank - https://www.apress.com/gp/book/9781430231141",
+      "PHP Objects, Patterns, and Practice - https://www.apress.com/gp/book/9781484244808",
+      "Modern PHP: New Features and Good Practices - https://www.oreilly.com/library/view/modern-php/9781491905173/",
+      "PHP для початківців - https://w3schoolsua.github.io/php/index.html"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/php"
+    ]
+  },
+  "Docker": {
+    "description": "🐳 Docker – це платформа з відкритим кодом, яка автоматизує розгортання додатків у контейнерах. Контейнери дозволяють ізолювати додатки та їх залежності, забезпечуючи консистентність середовища виконання та спрощуючи процес розробки, тестування та розгортання.\n\nОсновні особливості:\n- Легка вага та швидкий запуск контейнерів\n- Портативність: контейнери працюють однаково на різних середовищах\n- Спрощення процесу CI/CD\n- Можливість створення мікросервісної архітектури\n- Підтримка масштабованості та ефективного управління ресурсами\n\nПриклад використання Docker:\n```sh\ndocker run -d -p 80:80 nginx\n```\nПопулярні сфери використання:\n✅ Розгортання веб-додатків\n✅ Автоматизація тестування та CI/CD\n✅ Хмарні сервіси та оркестрація контейнерів (Kubernetes)\n✅ Розробка мікросервісів\n✅ Контейнеризація баз даних та серверних додатків",
+    "videos": [
+      "https://www.youtube.com/watch?v=RqTEHSBrYFw",
+      "https://www.youtube.com/watch?v=3c-iBn73dDE",
+      "https://www.youtube.com/watch?v=31ieHmcTUOk&list=PL4cUxeGkcC9hxjeEtdHFNYMtCpjNBm3h7",
+      "https://www.youtube.com/watch?v=O-z_vUr53iU&list=PLnFWJCugpwfzyZ7NbYVyajGIVjEsZK5JT",
+      "https://www.youtube.com/playlist?list=PLhW3qG5bs-L8xwz5zCIpFAhqWzP-6A3ZX",
+      "https://www.youtube.com/playlist?list=PLs4co9aXR8FoxnDL8O6IJybVDNv6GvAp4"
+    ],
+    "books": [
+      "Introduction to Docker - https://docker-curriculum.com",
+      "The Docker Handbook – Learn Docker for Beginners - https://www.freecodecamp.org/news/the-docker-handbook/",
+      "Docker in Action - https://www.manning.com/books/docker-in-action",
+      "Docker Deep Dive - https://jamesmckay.net/books/docker-deep-dive/",
+      "Mastering Docker - https://www.packtpub.com/product/mastering-docker-fourth-edition/9781803230031"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/docker"
+    ]
+  },
+  "JavaScript": {
+    "description": "JavaScript — це високорівнева, динамічна мова програмування, яка використовується для створення інтерактивних елементів на веб-сторінках. Вона дозволяє розробникам додавати функціональність до веб-сайтів, забезпечуючи динамічну взаємодію з користувачами. JavaScript широко використовується для валідації форм, створення анімацій, обробки подій та взаємодії з сервером без перезавантаження сторінки.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLWuPdIzAqBUiMnOSoJzwt3OHjVm2edPsm",
+      "https://www.youtube.com/watch?v=NJfwDM424IQ",
+      "https://www.youtube.com/watch?v=VtvBYvuMANU"
+    ],
+    "books": [
+      "Сучасний підручник з JavaScript - https://uk.javascript.info/",
+      "JavaScript та jQuery. Інтерактивна веброзробка - https://journal.gen.tech/post/naikrashi-knizhky-javascript-for-developers"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/javascript"
+    ]
+  },
+  "TypeScript": {
+    "description": "TypeScript — це надбудова над JavaScript, яка додає статичну типізацію та інші можливості, що покращують розробку великих додатків. Вона дозволяє виявляти помилки на етапі компіляції, що підвищує надійність та підтримуваність коду. TypeScript компілюється у звичайний JavaScript, тому може використовуватися в будь-якому середовищі, де працює JavaScript.",
+    "videos": [
+      "https://itvdn.com/ua/video/typescript-ua"
+    ],
+    "books": [
+      "TypeScript Мова програмування. Підручник онлайн - https://w3schoolsua.github.io/typescript/index.html"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/typescript"
+    ]
+  },
+  "HTML": {
+    "description": "HTML (HyperText Markup Language) — це стандартна мова розмітки для створення веб-сторінок. Вона визначає структуру веб-контенту за допомогою елементів, таких як заголовки, абзаци, зображення та посилання. HTML є основою веб-розробки, забезпечуючи базову структуру, яку можна стилізувати за допомогою CSS та оживляти за допомогою JavaScript.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLWuPdIzAqBUiMnOSoJzwt3OHjVm2edPsm",
+      "https://www.youtube.com/watch?v=NJfwDM424IQ",
+      "https://www.youtube.com/watch?v=VtvBYvuMANU"
+    ],
+    "books": [
+      "Основи програмування з HTML, CSS та JavaScript - https://prometheus.org.ua/prometheus-free/programming-fundamentals-html-css-javascript/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/html"
+    ]
+  },
+  "CSS": {
+    "description": "CSS (Cascading Style Sheets) — це мова стилів, яка використовується для опису зовнішнього вигляду документів, написаних мовами розмітки, такими як HTML. Вона дозволяє змінювати кольори, шрифти, розміри та розташування елементів на сторінці, забезпечуючи привабливий та зручний для користувача інтерфейс. CSS також підтримує адаптивний дизайн, що дозволяє створювати веб-сторінки, які добре виглядають на різних пристроях.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLWuPdIzAqBUiMnOSoJzwt3OHjVm2edPsm",
+      "https://www.youtube.com/watch?v=NJfwDM424IQ",
+      "https://www.youtube.com/watch?v=VtvBYvuMANU"
+    ],
+    "books": [
+      "Основи програмування з HTML, CSS та JavaScript - https://prometheus.org.ua/prometheus-free/programming-fundamentals-html-css-javascript/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/css"
+    ]
+  },
+  "C#": {
+    "description": "C# — це об'єктно-орієнтована мова програмування, розроблена компанією Microsoft. Вона поєднує в собі простоту та потужність, що робить її ідеальною для створення різноманітних застосунків: від десктопних програм до веб-сервісів і ігор. C# широко використовується в розробці ігор завдяки інтеграції з ігровим рушієм Unity.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLQOaTSbfxUtCrKs0nicOg2npJQYSPGO9r",
+      "https://www.youtube.com/watch?v=GhQdlIFylQ8"
+    ],
+    "books": [
+      "Вивчаємо C# через розробку ігор на Unity. 5-е видання - https://leader-books.com.ua/kompyuterna-literatura/vivchayemo-c-cherez-rozrobku-igor-na-unity-5-e-vidannya-ferrone-harrison",
+      "C# 9.0 in a Nutshell: The Definitive Reference - https://www.oreilly.com/library/view/c-90-in/9781098100964/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/csharp"
+    ]
+  },
+  "Unity": {
+    "description": "Unity — це потужний ігровий рушій, який дозволяє розробникам створювати 2D та 3D ігри для різних платформ, включаючи ПК, мобільні пристрої та консолі. Завдяки зручному інтерфейсу та підтримці мови C#, Unity є популярним вибором як серед початківців, так і досвідчених розробників.",
+    "videos": [
+      "https://itproger.com/ua/course/unity",
+      "https://www.youtube.com/playlist?list=PLQOaTSbfxUtBblUmgpI1P26nMOsN-Dqs2"
+    ],
+    "books": [
+      "Unity в дії. Мультиплатформенна розробка на C# - https://findbook.in.ua/books/unity-v-dieistvii-mul-tiplatformiennaia-razrabotka-na-c",
+      "Вивчаємо C# через розробку ігор на Unity. 5-е видання - https://leader-books.com.ua/kompyuterna-literatura/vivchayemo-c-cherez-rozrobku-igor-na-unity-5-e-vidannya-ferrone-harrison"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/unity"
+    ]
+  },
+  "Unreal Engine": {
+    "description": "Unreal Engine — це передовий ігровий рушій, розроблений компанією Epic Games. Він відомий своєю високоякісною графікою та потужними інструментами для створення реалістичних 3D-середовищ. Unreal Engine використовується для розробки як ігор ААА-класу, так і інді-проектів, а також для віртуальної реальності та архітектурних візуалізацій.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLWQWAXv3rt3E2auvNLo8WKhIeFYboaVIv",
+      "https://itproger.com/ua/course/unreal-engine"
+    ],
+    "books": [
+      "Unreal Engine 4 для початківців - https://www.oreilly.com/library/view/learning-unreal-engine/9781784391966/",
+      "Майстерність Unreal Engine 4 - https://www.oreilly.com/library/view/mastering-unreal-engine/9781784396527/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/unreal"
+    ]
+  },
+  "C": {
+    "description": "C — це мова програмування загального призначення, розроблена в 1972 році, яка досі залишається популярною. Вона дуже потужна; її використовували і продовжують використовувати для розробки операційних систем, баз даних, програм тощо.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLQOaTSbfxUtBm8r7D0qkKQFJ5edb4t40b",
+      "https://www.youtube.com/watch?v=KJgsSFOSQv0"
+    ],
+    "books": [
+      "C Programming Absolute Beginner's Guide - https://www.guru99.com/uk/best-c-books.html",
+      "The C Programming Language - https://www.guru99.com/uk/best-c-books.html"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/c"
+    ]
+  },
+  "Assembly": {
+    "description": "Мова асемблера (англ. assembly language) — мова програмування низького рівня для програмованої обчислювальної системи (мікропроцесора, мікроконтролера, комп'ютера або іншого програмованого пристрою), в якій існує сувора відповідність між операторами мови та машинними командами.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLk6CEY9XxSIAeK-EAh3QxxL1E2H9r8v1D",
+      "https://www.youtube.com/watch?v=4V0s1KZ2duY"
+    ],
+    "books": [
+      "Програмування мовою Асемблера - https://programming.in.ua/programming/assembler/23-book-1.html",
+      "Основи програмування на асемблері - https://www.znannya.org/?view=asm-foundations"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/assembly"
+    ]
+  },
+  "Rust": {
+    "description": "Rust — це сучасна мова програмування, яка надає можливість створювати надійне та ефективне програмне забезпечення. Вона поєднує в собі безпеку пам'яті та продуктивність, що робить її ідеальною для системного програмування, веб-розробки та інших сфер.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLQOaTSbfxUtBfEqGvu5sS8aG3C-oo4r8P",
+      "https://www.youtube.com/watch?v=zF34dRivLOw"
+    ],
+    "books": [
+      "Мова програмування Rust - https://rust-lang-ua.github.io/rustbook_ukrainian/",
+      "Rust by Example - https://doc.rust-lang.org/rust-by-example/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/rust"
+    ]
+  },
+  "Go": {
+    "description": "Go (також відома як Golang) — це мова програмування з відкритим кодом, розроблена компанією Google. Вона відзначається простим та чітким синтаксисом, високою продуктивністю та підтримкою паралельного програмування. Go ідеально підходить для створення масштабованих та ефективних веб-сервісів, мережевих інструментів та інших застосунків.",
+    "videos": [
+      "https://www.youtube.com/playlist?list=PLQOaTSbfxUtBm8r7D0qkKQFJ5edb4t40b",
+      "https://www.youtube.com/watch?v=KJgsSFOSQv0"
+    ],
+    "books": [
+      "Go Programming Language - https://www.guru99.com/uk/google-go-tutorial.html",
+      "Go in Action - https://www.manning.com/books/go-in-action"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/go"
+    ]
+  },
+  "Git": {
+    "description": "Git — це розподілена система контролю версій, яка дозволяє відстежувати зміни у файлах та координувати роботу між розробниками. Вона забезпечує ефективне управління версіями коду, підтримує паралельну роботу та спрощує процес злиття змін. Git є невід'ємним інструментом у сучасній розробці програмного забезпечення.",
+    "videos": [
+      "https://www.youtube.com/watch?v=DII9W0wi8kc",
+      "https://www.youtube.com/watch?v=HVsySz-h9r4"
+    ],
+    "books": [
+      "Pro Git - https://git-scm.com/book/uk/v2",
+      "Git для професійного програміста - https://www.oreilly.com/library/view/git-pocket-guide/9781449327507/"
+    ],
+    "roadmaps": [
+      "https://roadmap.sh/git"
+    ]
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "HTML": [
+    {
+      "question": "Яка мова програмування використовується для створення веб-сторінок?",
+      "options": [
+        "Python",
+        "HTML",
+        "C++",
+        "Java"
+      ],
+      "answer": "HTML"
+    },
+    {
+      "question": "Яка структура використовується для створення каркасу веб-сторінки?",
+      "options": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SQL"
+      ],
+      "answer": "HTML"
+    },
+    {
+      "question": "Який тег використовується для створення заголовків у HTML?",
+      "options": [
+        "<header>",
+        "<title>",
+        "<h1>",
+        "<head>"
+      ],
+      "answer": "<h1>"
+    },
+    {
+      "question": "Який атрибут HTML використовується для додавання посилання на зовнішній файл CSS?",
+      "options": [
+        "src",
+        "link",
+        "style",
+        "href"
+      ],
+      "answer": "href"
+    }
+  ],
+  "PHP": [
+    {
+      "question": "Який символ використовується для початку PHP-коду?",
+      "options": [
+        "<?php",
+        "<script>",
+        "<php>",
+        "<?"
+      ],
+      "answer": "<?php"
+    },
+    {
+      "question": "Яка функція використовується для виведення тексту в PHP?",
+      "options": [
+        "print()",
+        "echo",
+        "write()",
+        "output()"
+      ],
+      "answer": "echo"
+    },
+    {
+      "question": "Яке розширення мають файли, що містять PHP-код?",
+      "options": [
+        ".html",
+        ".php",
+        ".js",
+        ".css"
+      ],
+      "answer": ".php"
+    },
+    {
+      "question": "Яка змінна у PHP використовується за замовчуванням для передачі даних через форми методом POST?",
+      "options": [
+        "$_GET",
+        "$_SESSION",
+        "$_POST",
+        "$_REQUEST"
+      ],
+      "answer": "$_POST"
+    }
+  ],
+  "Java": [
+    {
+      "question": "Яке ключове слово використовується для оголошення класу в Java?",
+      "options": [
+        "class",
+        "public",
+        "object",
+        "new"
+      ],
+      "answer": "class"
+    },
+    {
+      "question": "Який метод використовується як точка входу у програму на Java?",
+      "options": [
+        "start()",
+        "main()",
+        "init()",
+        "run()"
+      ],
+      "answer": "main()"
+    },
+    {
+      "question": "Який оператор використовується для створення об'єкта в Java?",
+      "options": [
+        "new",
+        "create",
+        "make",
+        "build"
+      ],
+      "answer": "new"
+    },
+    {
+      "question": "Який тип даних використовується для збереження дробових чисел у Java?",
+      "options": [
+        "int",
+        "double",
+        "float",
+        "char"
+      ],
+      "answer": "double"
+    }
+  ],
+  "Python": [
+    {
+      "question": "Яке ключове слово використовується для визначення функції в Python?",
+      "options": [
+        "function",
+        "def",
+        "func",
+        "lambda"
+      ],
+      "answer": "def"
+    },
+    {
+      "question": "Який оператор використовується для імпорту модулів у Python?",
+      "options": [
+        "import",
+        "include",
+        "require",
+        "module"
+      ],
+      "answer": "import"
+    },
+    {
+      "question": "Як називається вбудована структура даних у Python для збереження пар «ключ-значення»?",
+      "options": [
+        "list",
+        "tuple",
+        "set",
+        "dictionary"
+      ],
+      "answer": "dictionary"
+    },
+    {
+      "question": "Який символ використовується для коментарів у Python?",
+      "options": [
+        "//",
+        "/* */",
+        "#",
+        "<!-- -->"
+      ],
+      "answer": "#"
+    }
+  ],
+  "JavaScript": [
+    {
+      "question": "Який метод використовується для додавання елемента в кінець масиву в JavaScript?",
+      "options": [
+        "push()",
+        "append()",
+        "add()",
+        "insert()"
+      ],
+      "answer": "push()"
+    },
+    {
+      "question": "Яке ключове слово використовується для оголошення змінної в JavaScript?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "all"
+      ],
+      "answer": "let"
+    },
+    {
+      "question": "Який оператор використовується для порівняння значень в JavaScript?",
+      "options": [
+        "==",
+        "===",
+        "!=",
+        "<>"
+      ],
+      "answer": "=="
+    },
+    {
+      "question": "Яка функція використовується для виведення даних у консоль в JavaScript?",
+      "options": [
+        "print()",
+        "console.print()",
+        "log()",
+        "console.log()"
+      ],
+      "answer": "console.log()"
+    }
+  ],
+  "TypeScript": [
+    {
+      "question": "Яке ключове слово використовується для оголошення типу змінної в TypeScript?",
+      "options": [
+        "type",
+        "var",
+        "let",
+        "const"
+      ],
+      "answer": "let"
+    },
+    {
+      "question": "Який тип даних в TypeScript використовується для визначення чисел?",
+      "options": [
+        "number",
+        "int",
+        "float",
+        "decimal"
+      ],
+      "answer": "number"
+    },
+    {
+      "question": "Яке ключове слово в TypeScript використовується для визначення інтерфейсу?",
+      "options": [
+        "interface",
+        "type",
+        "struct",
+        "class"
+      ],
+      "answer": "interface"
+    },
+    {
+      "question": "Який оператор в TypeScript використовується для визначення типу змінної?",
+      "options": [
+        "typeof",
+        "typeof",
+        "instanceof",
+        "checktype"
+      ],
+      "answer": "typeof"
+    }
+  ],
+  "CSS": [
+    {
+      "question": "Який властивість CSS використовується для зміни кольору тексту?",
+      "options": [
+        "color",
+        "font-color",
+        "text-color",
+        "background-color"
+      ],
+      "answer": "color"
+    },
+    {
+      "question": "Яке значення CSS властивості 'display' використовують для відображення елемента як блоку?",
+      "options": [
+        "inline",
+        "block",
+        "flex",
+        "grid"
+      ],
+      "answer": "block"
+    },
+    {
+      "question": "Яка одиниця вимірювання в CSS використовується для встановлення розміру шрифта?",
+      "options": [
+        "em",
+        "px",
+        "pt",
+        "cm"
+      ],
+      "answer": "px"
+    },
+    {
+      "question": "Яка властивість CSS використовується для створення відступів між елементами?",
+      "options": [
+        "padding",
+        "margin",
+        "spacing",
+        "gap"
+      ],
+      "answer": "margin"
+    }
+  ],
+  "Angular Developer": [
+    {
+      "question": "Який оператор використовується для інжекції залежностей в Angular?",
+      "options": [
+        "inject()",
+        "@Inject()",
+        "constructor()",
+        "dependency()"
+      ],
+      "answer": "@Inject()"
+    },
+    {
+      "question": "Яка директива в Angular використовується для відображення умовного вмісту?",
+      "options": [
+        "*ngFor",
+        "*ngIf",
+        "*ngSwitch",
+        "*ngElse"
+      ],
+      "answer": "*ngIf"
+    },
+    {
+      "question": "Що таке 'component' в Angular?",
+      "options": [
+        "Блок коду для створення користувацького інтерфейсу",
+        "Клас для керування станом додатку",
+        "Тип даних для зберігання інформації",
+        "Інтерфейс для зв'язку з сервером"
+      ],
+      "answer": "Блок коду для створення користувацького інтерфейсу"
+    },
+    {
+      "question": "Який файл конфігурації використовує Angular для налаштування маршрутизації?",
+      "options": [
+        "angular.json",
+        "app-routing.module.ts",
+        "app.component.ts",
+        "tsconfig.json"
+      ],
+      "answer": "app-routing.module.ts"
+    }
+  ],
+  "C++": [
+    {
+      "question": "Яке ключове слово використовується для створення класу в C++?",
+      "options": [
+        "class",
+        "struct",
+        "object",
+        "new"
+      ],
+      "answer": "class"
+    },
+    {
+      "question": "Який оператор використовується для оголошення вказівника в C++?",
+      "options": [
+        "*",
+        "&",
+        "$",
+        "%"
+      ],
+      "answer": "*"
+    },
+    {
+      "question": "Який метод використовується для введення даних в C++?",
+      "options": [
+        "cin",
+        "input()",
+        "read()",
+        "scanf()"
+      ],
+      "answer": "cin"
+    },
+    {
+      "question": "Яка функція в C++ використовується для завершення програми?",
+      "options": [
+        "exit()",
+        "end()",
+        "return 0;",
+        "finish()"
+      ],
+      "answer": "return 0;"
+    }
+  ],
+  "C#": [
+    {
+      "question": "Яке ключове слово використовується для оголошення класу в C#?",
+      "options": [
+        "class",
+        "struct",
+        "object",
+        "new"
+      ],
+      "answer": "class"
+    },
+    {
+      "question": "Який оператор використовується для доступу до членів класу в C#?",
+      "options": [
+        ".",
+        "->",
+        "::",
+        "#"
+      ],
+      "answer": "."
+    },
+    {
+      "question": "Яке ключове слово використовується для оголошення змінної, яка не може бути змінена після ініціалізації в C#?",
+      "options": [
+        "final",
+        "readonly",
+        "const",
+        "static"
+      ],
+      "answer": "const"
+    },
+    {
+      "question": "Який тип даних в C# використовується для зберігання цілих чисел?",
+      "options": [
+        "int",
+        "float",
+        "decimal",
+        "double"
+      ],
+      "answer": "int"
+    }
+  ],
+  "Unity": [
+    {
+      "question": "Яка функція в Unity використовується для оновлення логіки гри кожен кадр?",
+      "options": [
+        "Start()",
+        "Update()",
+        "Awake()",
+        "FixedUpdate()"
+      ],
+      "answer": "Update()"
+    },
+    {
+      "question": "Яка директива в Unity використовується для прив'язки об'єкта до сцени?",
+      "options": [
+        "Transform",
+        "Prefab",
+        "GameObject",
+        "Component"
+      ],
+      "answer": "GameObject"
+    },
+    {
+      "question": "Яка функція в Unity використовується для запуску сцени?",
+      "options": [
+        "LoadScene()",
+        "StartScene()",
+        "OpenScene()",
+        "SceneManager.LoadScene()"
+      ],
+      "answer": "SceneManager.LoadScene()"
+    },
+    {
+      "question": "Який компонент в Unity використовується для переміщення об'єкта в просторі?",
+      "options": [
+        "Rigidbody",
+        "Collider",
+        "Transform",
+        "Animator"
+      ],
+      "answer": "Transform"
+    }
+  ],
+  "Unreal Engine": [
+    {
+      "question": "Який мову програмування використовує Unreal Engine для написання ігрової логіки?",
+      "options": [
+        "C#",
+        "C++",
+        "Python",
+        "Java"
+      ],
+      "answer": "C++"
+    },
+    {
+      "question": "Який компонент в Unreal Engine використовується для управління фізикою об'єкта?",
+      "options": [
+        "PhysicsComponent",
+        "RigidBody",
+        "Collider",
+        "StaticMesh"
+      ],
+      "answer": "RigidBody"
+    },
+    {
+      "question": "Який редактор в Unreal Engine використовується для створення рівнів та сценаріїв?",
+      "options": [
+        "Material Editor",
+        "Blueprint Visual Scripting",
+        "Level Editor",
+        "Particle Editor"
+      ],
+      "answer": "Level Editor"
+    },
+    {
+      "question": "Який клас в Unreal Engine використовується для створення ігор та об'єктів в C++?",
+      "options": [
+        "AActor",
+        "AObject",
+        "AGameObject",
+        "UObject"
+      ],
+      "answer": "AActor"
+    }
+  ],
+  "C": [
+    {
+      "question": "Яке ключове слово використовується для оголошення функції в C?",
+      "options": [
+        "function",
+        "def",
+        "int",
+        "void"
+      ],
+      "answer": "int"
+    },
+    {
+      "question": "Який оператор використовується для доступу до елементів масиву в C?",
+      "options": [
+        "()",
+        "{}",
+        "[]",
+        "||"
+      ],
+      "answer": "[]"
+    },
+    {
+      "question": "Який тип даних використовується для зберігання цілих чисел в C?",
+      "options": [
+        "int",
+        "float",
+        "double",
+        "char"
+      ],
+      "answer": "int"
+    },
+    {
+      "question": "Яка функція використовується для виведення тексту на екран у C?",
+      "options": [
+        "print()",
+        "printf()",
+        "write()",
+        "out()"
+      ],
+      "answer": "printf()"
+    }
+  ],
+  "Assembly": [
+    {
+      "question": "Яка інструкція в Assembly використовується для завантаження значення в реєстр?",
+      "options": [
+        "MOV",
+        "LOAD",
+        "PUSH",
+        "SET"
+      ],
+      "answer": "MOV"
+    },
+    {
+      "question": "Яка інструкція в Assembly використовується для порівняння двох значень?",
+      "options": [
+        "CMP",
+        "EQU",
+        "TEST",
+        "COMPARE"
+      ],
+      "answer": "CMP"
+    },
+    {
+      "question": "Який тип операцій в Assembly здійснюється за допомогою інструкцій 'ADD' та 'SUB'?",
+      "options": [
+        "Математичні операції",
+        "Операції з рядками",
+        "Операції з пам'яттю",
+        "Операції з прапорцями"
+      ],
+      "answer": "Математичні операції"
+    },
+    {
+      "question": "Яка інструкція в Assembly використовується для переходу до іншої частини програми?",
+      "options": [
+        "JMP",
+        "GO",
+        "CALL",
+        "MOV"
+      ],
+      "answer": "JMP"
+    }
+  ],
+  "Rust": [
+    {
+      "question": "Яке ключове слово використовується для оголошення змінної в Rust?",
+      "options": [
+        "let",
+        "var",
+        "mut",
+        "const"
+      ],
+      "answer": "let"
+    },
+    {
+      "question": "Яке ключове слово використовується для створення структури в Rust?",
+      "options": [
+        "struct",
+        "object",
+        "class",
+        "record"
+      ],
+      "answer": "struct"
+    },
+    {
+      "question": "Який тип даних використовується для зберігання цілих чисел в Rust?",
+      "options": [
+        "int",
+        "i32",
+        "float",
+        "char"
+      ],
+      "answer": "i32"
+    },
+    {
+      "question": "Яка функція використовується для виведення даних на екран в Rust?",
+      "options": [
+        "print()",
+        "println!()",
+        "echo()",
+        "printf()"
+      ],
+      "answer": "println!()"
+    }
+  ],
+  "SQL": [
+    {
+      "question": "Яка команда SQL використовується для вибірки даних з таблиці?",
+      "options": [
+        "SELECT",
+        "GET",
+        "FETCH",
+        "RETRIEVE"
+      ],
+      "answer": "SELECT"
+    },
+    {
+      "question": "Яка команда SQL використовується для створення нової таблиці?",
+      "options": [
+        "CREATE TABLE",
+        "ADD TABLE",
+        "NEW TABLE",
+        "MAKE TABLE"
+      ],
+      "answer": "CREATE TABLE"
+    },
+    {
+      "question": "Яка команда SQL використовується для видалення записів з таблиці?",
+      "options": [
+        "REMOVE",
+        "DELETE",
+        "DROP",
+        "CLEAR"
+      ],
+      "answer": "DELETE"
+    },
+    {
+      "question": "Який оператор SQL використовується для фільтрації даних?",
+      "options": [
+        "WHERE",
+        "FILTER",
+        "HAVING",
+        "LIMIT"
+      ],
+      "answer": "WHERE"
+    }
+  ],
+  "Docker": [
+    {
+      "question": "Яка команда Docker використовується для створення нового контейнера?",
+      "options": [
+        "docker build",
+        "docker create",
+        "docker run",
+        "docker start"
+      ],
+      "answer": "docker run"
+    },
+    {
+      "question": "Яка команда Docker використовується для отримання списку всіх контейнерів?",
+      "options": [
+        "docker ps",
+        "docker containers",
+        "docker list",
+        "docker show"
+      ],
+      "answer": "docker ps"
+    },
+    {
+      "question": "Яка команда Docker використовується для побудови образу з Dockerfile?",
+      "options": [
+        "docker build",
+        "docker pull",
+        "docker create",
+        "docker image"
+      ],
+      "answer": "docker build"
+    },
+    {
+      "question": "Яка команда Docker використовується для зупинки працюючого контейнера?",
+      "options": [
+        "docker stop",
+        "docker pause",
+        "docker kill",
+        "docker shutdown"
+      ],
+      "answer": "docker stop"
+    }
+  ],
+  "Go": [
+    {
+      "question": "Яке ключове слово використовується для оголошення змінної в Go?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "define"
+      ],
+      "answer": "var"
+    },
+    {
+      "question": "Яке ключове слово використовується для створення нової функції в Go?",
+      "options": [
+        "def",
+        "func",
+        "function",
+        "create"
+      ],
+      "answer": "func"
+    },
+    {
+      "question": "Який оператор використовується для оголошення константи в Go?",
+      "options": [
+        "const",
+        "constant",
+        "final",
+        "immutable"
+      ],
+      "answer": "const"
+    },
+    {
+      "question": "Якого типу даних в Go за замовчуванням є змінні без значення?",
+      "options": [
+        "nil",
+        "null",
+        "undefined",
+        "void"
+      ],
+      "answer": "nil"
+    }
+  ],
+  "Git": [
+    {
+      "question": "Яка команда Git використовується для створення нового репозиторію?",
+      "options": [
+        "git init",
+        "git create",
+        "git start",
+        "git new"
+      ],
+      "answer": "git init"
+    },
+    {
+      "question": "Яка команда Git використовується для додавання змін до індексу?",
+      "options": [
+        "git add",
+        "git commit",
+        "git push",
+        "git update"
+      ],
+      "answer": "git add"
+    },
+    {
+      "question": "Яка команда Git використовується для відправки змін на віддалений репозиторій?",
+      "options": [
+        "git push",
+        "git pull",
+        "git send",
+        "git commit"
+      ],
+      "answer": "git push"
+    },
+    {
+      "question": "Яка команда Git використовується для злиття двох гілок?",
+      "options": [
+        "git merge",
+        "git combine",
+        "git join",
+        "git unify"
+      ],
+      "answer": "git merge"
+    }
+  ]
+}
